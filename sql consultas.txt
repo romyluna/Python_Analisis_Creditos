@@ -1,0 +1,11 @@
+-- Créditos con montos negativos
+SELECT * FROM creditos
+WHERE monto_credito < 0;
+
+-- Fechas inválidas (ejemplo: fuera de 2023-2024)
+SELECT * FROM creditos
+WHERE fecha_otorgamiento NOT BETWEEN '2023-01-01' AND '2024-12-31';
+
+-- Saldos mayores al monto otorgado
+SELECT * FROM creditos
+WHERE saldo > monto_credito;

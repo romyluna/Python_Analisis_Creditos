@@ -1,0 +1,6 @@
+cliente_id,nombre,fecha_otorgamiento,monto_credito,saldo
+1001,Ana Lopez,2024-02-01,1500000,1400000
+1002,Juan Perez,2024-15-05,2000000,1800000
+1003,Maria Gomez,2024-03-10,-500000,0
+1004,Carlos Diaz,2023-11-20,800000,800000
+1005,Lucia Fernandez,2024-04-01,1200000,1300000
